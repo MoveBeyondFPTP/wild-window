@@ -175,7 +175,7 @@ window.WW_CAMS = [
       "colony",
       "night"
     ],
-    "yt": "PmzPqiB0jaE",
+    "yt": "JLWqo5cX19U",
     "channelId": "UCSlIi8WXERrJUce_les6V6w",
     "tone": "#bcd3e6",
     "blurb": "The world's smallest penguins. They come ashore in rafts just after dusk.",
@@ -591,7 +591,7 @@ window.WW_CAMS = [
       "aquarium",
       "tropical"
     ],
-    "yt": "lin8TLZfuks",
+    "yt": "XtprIja8k2M",
     "channelId": "UCzK4mZybYjXr6kiPcSNwWJg",
     "tone": "#f6d58e",
     "blurb": "Sharks glide among schools of tropical fish in a Vienna aquarium.",
@@ -879,7 +879,7 @@ window.WW_CAMS = [
       "falcon",
       "nest"
     ],
-    "yt": "vXKPXLE-hYw",
+    "yt": "9vvV5sVvvK8",
     "channelId": "UCzbydNAcB7jeJGssRFb_dCA",
     "tone": "#f3cdb8",
     "blurb": "Lesser kestrels, tiny falcons, nesting in a nature park.",
@@ -1414,7 +1414,8 @@ window.WW_CAMS = [
     "channelId": "UCGb_c0j3vHX1cJNYhhiAKYA",
     "tone": "#e8dcc6",
     "blurb": "Fuzzy donkeys hanging out in their barn.",
-    "ytTitle": "Goldy's Farm Arena"
+    "ytTitle": "Goldy's Farm Arena",
+    "retired": "2026-11-30"
   },
   {
     "id": "black-storks-parnu",
@@ -1433,7 +1434,8 @@ window.WW_CAMS = [
     "channelId": "UCCvBXTVqksM0wSaqd19N0Sg",
     "tone": "#d6e4cc",
     "blurb": "A rare black stork family nesting in the Estonian woods.",
-    "ytTitle": "Must toonekurg 4"
+    "ytTitle": "Must toonekurg 4",
+    "retired": "2026-11-30"
   },
   {
     "id": "penguins-pacific",
@@ -1753,7 +1755,7 @@ window.WW_CAMS = [
     "channelId": "UCrNicqyCSAUuxSzUi6VChvw",
     "tone": "#bcd3e6",
     "blurb": "A playroom of named kittens with big personalities.",
-    "ytTitle": "Kitkat Playroom LIVE: ⭐ Meet the Acronyms & Marley! Seven wonderfully playful kittens ⭐"
+    "ytTitle": "Kitkat Playroom LIVE: ⭐ Meet the Acronyms & Marley! Seven playful kittens in a Winter Wonderland 🎄⛄🎁"
   },
   {
     "id": "woodland-pantry-maine",
@@ -1849,7 +1851,8 @@ window.WW_CAMS = [
     "channelId": "UCEpDjqeFIGTqHwk-uULx72Q",
     "tone": "#c9d6e8",
     "blurb": "Thousands of elk gather here each winter below the Tetons.",
-    "ytTitle": "Spring Creek Ranch - SeeJH.ai"
+    "ytTitle": "Spring Creek Ranch - SeeJH.ai",
+    "retired": "2026-11-30"
   },
   {
     "id": "polar-bears-kansas-city",
@@ -2210,7 +2213,7 @@ window.WW_CAMS = [
       "rescue",
       "sanctuary"
     ],
-    "yt": "6Aq-E-6juTE",
+    "yt": "sA9GybHRtiE",
     "channelId": "UClB2FZ7Qvwq0Ons_6jN1lAQ",
     "tone": "#bcd3e6",
     "blurb": "Rescued cats napping, playing and waiting for adoption.",
@@ -2248,11 +2251,11 @@ window.WW_CAMS = [
       "nest",
       "lake"
     ],
-    "yt": "RwfrtNaznW4",
+    "yt": "l5QokqEVmHw",
     "channelId": "UCJ8DHJ5VCVLm-o_Wo65VBaA",
     "tone": "#bfd8c8",
     "blurb": "England's best-known osprey nest, overlooking Rutland Water. Spring to late summer.",
-    "ytTitle": "LRWT - Rutland Water Ospreys Lagoon 4 Live Webcam (Wide Angle)"
+    "ytTitle": "LRWT - Lagoon 4 Ospreys Live Webcam (Wide Angle)"
   },
   {
     "id": "storks-suwalki",
@@ -2420,7 +2423,7 @@ window.WW_CAMS = [
     "channelId": "UCE3VoxyYmyQCReOXk2ogsVg",
     "tone": "#d9c7e8",
     "blurb": "Giraffe yard outdoor live stream: Tessa is due to give birth any day now.",
-    "ytTitle": "Cincinnati Zoo Giraffe Birth Watch - Indoor",
+    "ytTitle": "Cincinnati Zoo Giraffe Live Cam - Indoor",
     "auto": true,
     "added": "2026-10-27"
   },
@@ -2474,7 +2477,7 @@ window.WW_CAMS = [
       "cats",
       "rescue"
     ],
-    "yt": "iNhKMpI9Hak",
+    "yt": "3j9-BMePmLE",
     "channelId": "UClB2FZ7Qvwq0Ons_6jN1lAQ",
     "tone": "#e8dcc6",
     "blurb": "The Rescue has multiple camera streams.",
@@ -2616,7 +2619,8 @@ window.WW_CAMS = [
     "blurb": "Live deer cam, 24/7 whitetail deer feeding live from Canada.",
     "ytTitle": "🦌 Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
     "auto": true,
-    "added": "2026-11-09"
+    "added": "2026-11-09",
+    "retired": "2026-11-30"
   },
   {
     "id": "auto-lions-vs-leopards-vs-hyenas-miqe9o",
@@ -2694,7 +2698,7 @@ window.WW_CAMS = [
     "channelId": "UCtllXAWa3EcfcsL5tvpqGSw",
     "tone": "#d6e4cc",
     "blurb": "The CCC is a non-profit citizen science art project.",
-    "ytTitle": "Coral City Camera (Miami's Free-Range Aquarium Underwater Livestream)",
+    "ytTitle": "Live Underwater Coral Reef Cam 24/7: Miami Ocean Wildlife Livestream | Coral City Camera",
     "auto": true,
     "added": "2026-11-09"
   },
@@ -2954,5 +2958,138 @@ window.WW_CAMS = [
     "ytTitle": "Hippo Cove Front Live Cam",
     "auto": true,
     "added": "2026-11-23"
+  },
+  {
+    "id": "auto-deer-and-wildlife-in-the-backwoo-wsbgj4",
+    "title": "DEER and Wildlife In The Backwoods",
+    "place": "Eastern Backwoods Outdoors",
+    "cat": "safari",
+    "tags": [
+      "birds",
+      "wildlife",
+      "deer",
+      "fox",
+      "animals"
+    ],
+    "yt": "wSBgj42cshc",
+    "channelId": "UCwKZbPPsC3feAft_2CXLzRQ",
+    "tone": "#c9d6e8",
+    "blurb": "Welcome to Eastern Backwoods Outdoors \"Deer Camera\".",
+    "ytTitle": "Live DEER and Wildlife In The Backwoods",
+    "auto": true,
+    "added": "2026-11-30"
+  },
+  {
+    "id": "auto-deer-cams-15-rotating-cameras-7--znnu6j",
+    "title": "Deer Cams, 15 rotating cameras, 7 Square",
+    "place": "Las Raices Ranch",
+    "cat": "safari",
+    "tags": [
+      "rabbit",
+      "bird",
+      "birds",
+      "feeder",
+      "african",
+      "wildlife",
+      "deer",
+      "animal"
+    ],
+    "yt": "znnU6-JRzFE",
+    "channelId": "UCusqc5EFvvYqXgBaeoIAyJw",
+    "tone": "#e8dcc6",
+    "blurb": "Seven square miles of cameras across Las Raices Ranch.",
+    "ytTitle": "24/7 Live Deer Cams, 15 rotating cameras, 7 Square Miles!",
+    "auto": true,
+    "added": "2026-11-30"
+  },
+  {
+    "id": "auto-streaming-peaceful-hummingbird-f-iu6khd",
+    "title": "Streaming Peaceful Hummingbird Feeder",
+    "place": "Alyssa's Nature Sanctuary",
+    "cat": "birds",
+    "tags": [
+      "rescue",
+      "sanctuary",
+      "bird",
+      "birds",
+      "hummingbird",
+      "hummingbirds",
+      "feeder",
+      "nest",
+      "wildlife"
+    ],
+    "yt": "Iu6kH-Dd2Vc",
+    "channelId": "UCkirg3K9o212uh5BEt100NQ",
+    "tone": "#d6e4cc",
+    "blurb": "🔔 Please SUBSCRIBE and LIKE the stream.",
+    "ytTitle": "🔴 Live Streaming 24/7 HD 🔊 Peaceful Hummingbird Feeder Camera",
+    "auto": true,
+    "added": "2026-11-30"
+  },
+  {
+    "id": "auto-deer-bird-wildlife-cam-oi8r4u",
+    "title": "Deer, Bird & Wildlife Cam",
+    "place": "Woodlands Critter Quest",
+    "cat": "birds",
+    "tags": [
+      "bird",
+      "birds",
+      "ducks",
+      "wildlife",
+      "deer",
+      "fox",
+      "animals"
+    ],
+    "yt": "oI8R4_UG3Fs",
+    "channelId": "UCaLACDf5aXquc4-i89vfyqg",
+    "tone": "#bcd3e6",
+    "blurb": "Welcome to Critter Cove at Woodlands Critter Quest!",
+    "ytTitle": "Live Deer, Bird & Wildlife Cam",
+    "auto": true,
+    "added": "2026-11-30"
+  },
+  {
+    "id": "auto-meet-our-2-black-ch-kittens-emo--lgzyp9",
+    "title": "Meet our 2 black CH kittens, Emo & Rebel",
+    "place": "Kitkat Playroom",
+    "cat": "cuddly",
+    "tags": [
+      "kitten",
+      "kittens",
+      "cats",
+      "rescue",
+      "animal"
+    ],
+    "yt": "LgZYp9X2LFs",
+    "channelId": "UCrNicqyCSAUuxSzUi6VChvw",
+    "tone": "#d9c7e8",
+    "blurb": "Meet the Goth Boys, Emo & Rebel!",
+    "ytTitle": "Kitkat Playroom LIVE: Meet our 2 black CH kittens, Emo & Rebel 🐈‍⬛ Super affectionate & determined 💕",
+    "auto": true,
+    "added": "2026-11-30"
+  },
+  {
+    "id": "auto-marvel-at-sea-animals-in-stunnin-oz5i8o",
+    "title": "Marvel at Sea Animals in Stunning 8K",
+    "place": "8K TUBE Planet",
+    "cat": "ocean",
+    "tags": [
+      "aquarium",
+      "reef",
+      "coral",
+      "jellyfish",
+      "fish",
+      "dolphins",
+      "underwater",
+      "animal",
+      "animals"
+    ],
+    "yt": "Oz5I8oS_oIw",
+    "channelId": "UC5GBWpAHQ9zcXrDAlzdzxHA",
+    "tone": "#bfd8c8",
+    "blurb": "Marvel at Sea Animals in Stunning 8K ULTRA HD Aquarium – Dive into the Mesmerizing Underwater Realm, Sea Jellyfish, Coral Reefs Step into a breathtaking…",
+    "ytTitle": "Marvel at Sea Animals in Stunning 8K ULTRA HD Aquarium – Dive into the Mesmerizing Underwater Realm",
+    "auto": true,
+    "added": "2026-11-30"
   }
 ];
