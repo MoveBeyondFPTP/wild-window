@@ -175,7 +175,7 @@ window.WW_CAMS = [
       "colony",
       "night"
     ],
-    "yt": "JLWqo5cX19U",
+    "yt": "90-63FG3G7I",
     "channelId": "UCSlIi8WXERrJUce_les6V6w",
     "tone": "#bcd3e6",
     "blurb": "The world's smallest penguins. They come ashore in rafts just after dusk.",
@@ -358,7 +358,8 @@ window.WW_CAMS = [
     "channelId": "UC2Sk0aXLq3ADkH_USGPKT_Q",
     "tone": "#d6e4cc",
     "blurb": "A wilder panda enclosure in the misty mountains of Sichuan.",
-    "ytTitle": "LIVE Underwater Salmon Cam - Katmai National Park, Alaska | explore.org"
+    "ytTitle": "LIVE Underwater Salmon Cam - Katmai National Park, Alaska | explore.org",
+    "retired": "2026-12-07"
   },
   {
     "id": "capybaras-taronga",
@@ -591,7 +592,7 @@ window.WW_CAMS = [
       "aquarium",
       "tropical"
     ],
-    "yt": "XtprIja8k2M",
+    "yt": "k-5hJhzRhhQ",
     "channelId": "UCzK4mZybYjXr6kiPcSNwWJg",
     "tone": "#f6d58e",
     "blurb": "Sharks glide among schools of tropical fish in a Vienna aquarium.",
@@ -803,7 +804,7 @@ window.WW_CAMS = [
       "aquarium",
       "underwater"
     ],
-    "yt": "GelCrPQeUtg",
+    "yt": "hWLFL6BmUyE",
     "channelId": "UCzK4mZybYjXr6kiPcSNwWJg",
     "tone": "#d6e4cc",
     "blurb": "Sharks and colorful fish sharing a big underwater tank.",
@@ -879,7 +880,7 @@ window.WW_CAMS = [
       "falcon",
       "nest"
     ],
-    "yt": "9vvV5sVvvK8",
+    "yt": "imRFAb5Nm7Q",
     "channelId": "UCzbydNAcB7jeJGssRFb_dCA",
     "tone": "#f3cdb8",
     "blurb": "Lesser kestrels, tiny falcons, nesting in a nature park.",
@@ -1298,7 +1299,7 @@ window.WW_CAMS = [
       "cat",
       "zoo"
     ],
-    "yt": "lbon7ER65L0",
+    "yt": "0RgRi67awZ0",
     "channelId": "UCB-zCeE3hpdWcnVaZePAwFQ",
     "tone": "#bcd3e6",
     "blurb": "A pride of lions, sometimes with cubs, in their zoo home.",
@@ -1410,12 +1411,11 @@ window.WW_CAMS = [
       "farm",
       "barn"
     ],
-    "yt": "e5oTqFyMKSM",
+    "yt": "2wxb18scC_4",
     "channelId": "UCGb_c0j3vHX1cJNYhhiAKYA",
     "tone": "#e8dcc6",
     "blurb": "Fuzzy donkeys hanging out in their barn.",
-    "ytTitle": "Goldy's Farm Arena",
-    "retired": "2026-11-30"
+    "ytTitle": "Goldy's Farm Arena"
   },
   {
     "id": "black-storks-parnu",
@@ -1755,7 +1755,7 @@ window.WW_CAMS = [
     "channelId": "UCrNicqyCSAUuxSzUi6VChvw",
     "tone": "#bcd3e6",
     "blurb": "A playroom of named kittens with big personalities.",
-    "ytTitle": "Kitkat Playroom LIVE: ⭐ Meet the Acronyms & Marley! Seven playful kittens in a Winter Wonderland 🎄⛄🎁"
+    "ytTitle": "Kitkat Playroom LIVE: Meet Osha, Marley, Rebel & Emo! Four panther kittens in a Winter Wonderland 🎄⛄"
   },
   {
     "id": "woodland-pantry-maine",
@@ -2213,7 +2213,7 @@ window.WW_CAMS = [
       "rescue",
       "sanctuary"
     ],
-    "yt": "sA9GybHRtiE",
+    "yt": "KY0gAuv8qgo",
     "channelId": "UClB2FZ7Qvwq0Ons_6jN1lAQ",
     "tone": "#bcd3e6",
     "blurb": "Rescued cats napping, playing and waiting for adoption.",
@@ -2251,11 +2251,11 @@ window.WW_CAMS = [
       "nest",
       "lake"
     ],
-    "yt": "l5QokqEVmHw",
+    "yt": "OHjsfY9IVJg",
     "channelId": "UCJ8DHJ5VCVLm-o_Wo65VBaA",
     "tone": "#bfd8c8",
     "blurb": "England's best-known osprey nest, overlooking Rutland Water. Spring to late summer.",
-    "ytTitle": "LRWT - Lagoon 4 Ospreys Live Webcam (Wide Angle)"
+    "ytTitle": "LRWT - Rutland Water Ospreys Lagoon 4 Live Webcam (Wide Angle)"
   },
   {
     "id": "storks-suwalki",
@@ -2477,11 +2477,11 @@ window.WW_CAMS = [
       "cats",
       "rescue"
     ],
-    "yt": "3j9-BMePmLE",
+    "yt": "pXJ59QfFlOY",
     "channelId": "UClB2FZ7Qvwq0Ons_6jN1lAQ",
     "tone": "#e8dcc6",
     "blurb": "The Rescue has multiple camera streams.",
-    "ytTitle": "Friends of Felines Rescue Center (FFRC)",
+    "ytTitle": "Friends of Felines’ Rescue Center",
     "auto": true,
     "added": "2026-10-27"
   },
@@ -2602,7 +2602,8 @@ window.WW_CAMS = [
     "blurb": "Crow was born with a condition called atresia ani, with rectovaginal fistula.",
     "ytTitle": "The Crow's Nest 🐾🥰",
     "auto": true,
-    "added": "2026-11-02"
+    "added": "2026-11-02",
+    "retired": "2026-12-07"
   },
   {
     "id": "auto-deer-cam-356iya",
@@ -2613,14 +2614,13 @@ window.WW_CAMS = [
       "deer",
       "animal"
     ],
-    "yt": "2b4RnPasgmw",
+    "yt": "5l07J-BrT5w",
     "channelId": "UC-ywdvCNkkYdoIsKWLHCvog",
     "tone": "#f3cdb8",
     "blurb": "Live deer cam, 24/7 whitetail deer feeding live from Canada.",
     "ytTitle": "🦌 Live Deer Cam 24/7 | Whitetail Deer Feeding Live from Canada",
     "auto": true,
-    "added": "2026-11-09",
-    "retired": "2026-11-30"
+    "added": "2026-11-09"
   },
   {
     "id": "auto-lions-vs-leopards-vs-hyenas-miqe9o",
@@ -2698,7 +2698,7 @@ window.WW_CAMS = [
     "channelId": "UCtllXAWa3EcfcsL5tvpqGSw",
     "tone": "#d6e4cc",
     "blurb": "The CCC is a non-profit citizen science art project.",
-    "ytTitle": "Live Underwater Coral Reef Cam 24/7: Miami Ocean Wildlife Livestream | Coral City Camera",
+    "ytTitle": "Coral City Camera | Live Underwater Coral Reef Cam 24/7: Miami Ocean Wildlife Livestream",
     "auto": true,
     "added": "2026-11-09"
   },
@@ -2851,7 +2851,7 @@ window.WW_CAMS = [
       "farm",
       "sanctuary"
     ],
-    "yt": "JmrzmmUD_es",
+    "yt": "JhCKC32Af98",
     "channelId": "UCCBtzQdyjuJci9uqDF3lpZQ",
     "tone": "#d6e4cc",
     "blurb": "*superchat dispense only for now!",
@@ -3022,7 +3022,7 @@ window.WW_CAMS = [
     "channelId": "UCkirg3K9o212uh5BEt100NQ",
     "tone": "#d6e4cc",
     "blurb": "🔔 Please SUBSCRIBE and LIKE the stream.",
-    "ytTitle": "🔴 Live Streaming 24/7 HD 🔊 Peaceful Hummingbird Feeder Camera",
+    "ytTitle": "🔴 Live 24/7 🔊 Hummingbird Feeder Cam with Relaxing Sounds",
     "auto": true,
     "added": "2026-11-30"
   },
@@ -3066,7 +3066,8 @@ window.WW_CAMS = [
     "blurb": "Meet the Goth Boys, Emo & Rebel!",
     "ytTitle": "Kitkat Playroom LIVE: Meet our 2 black CH kittens, Emo & Rebel 🐈‍⬛ Super affectionate & determined 💕",
     "auto": true,
-    "added": "2026-11-30"
+    "added": "2026-11-30",
+    "retired": "2026-12-07"
   },
   {
     "id": "auto-marvel-at-sea-animals-in-stunnin-oz5i8o",
@@ -3091,5 +3092,126 @@ window.WW_CAMS = [
     "ytTitle": "Marvel at Sea Animals in Stunning 8K ULTRA HD Aquarium – Dive into the Mesmerizing Underwater Realm",
     "auto": true,
     "added": "2026-11-30"
+  },
+  {
+    "id": "auto-wonders-of-the-animal-kingdom-jevakg",
+    "title": "Wonders of the Animal Kingdom",
+    "place": "Nat Geo Animals",
+    "cat": "safari",
+    "tags": [
+      "cat",
+      "cats",
+      "sanctuary",
+      "fish",
+      "seal",
+      "lions",
+      "leopard",
+      "wildlife",
+      "bears",
+      "fox"
+    ],
+    "yt": "JEvAKgSY3II",
+    "channelId": "UCDPk9MG2RexnOMGTD-YnSnA",
+    "tone": "#f3cdb8",
+    "blurb": "Explore the wonders of the natural world with Nat Geo Animals in this livestream special.",
+    "ytTitle": "🔴 LIVE: Wonders of the Animal Kingdom | 24/7 Wildlife Marathon | Nat Geo Animals",
+    "auto": true,
+    "added": "2026-12-07"
+  },
+  {
+    "id": "auto-panda-at-chengdu-panda-base-suxpni",
+    "title": "Panda At Chengdu Panda Base",
+    "place": "iPanda",
+    "cat": "cuddly",
+    "tags": [
+      "sanctuary",
+      "panda",
+      "pandas",
+      "wildlife"
+    ],
+    "yt": "SUXPnIEpbn4",
+    "channelId": "UCtEgLf0_j1vJLz0aNEdO2SQ",
+    "tone": "#f6d58e",
+    "blurb": "Chengdu Research Base of Giant Panda Breeding is one of the biggest panda sanctuaries in China.",
+    "ytTitle": "Panda 24/7 HD Live At Chengdu Panda Base",
+    "auto": true,
+    "added": "2026-12-07"
+  },
+  {
+    "id": "auto-wildlife-watch-qpukdd",
+    "title": "Wildlife Watch",
+    "place": "Africam",
+    "cat": "safari",
+    "tags": [
+      "safari",
+      "waterhole",
+      "africa",
+      "african",
+      "elephants",
+      "lions",
+      "giraffes",
+      "wildlife",
+      "animal"
+    ],
+    "yt": "qpukdDslCjk",
+    "channelId": "UCuoNAKa3P0QR1Lw9QdpmoVg",
+    "tone": "#c9d6e8",
+    "blurb": "Never miss a sighting.",
+    "ytTitle": "Wildlife Watch LIVE: 24/7 Africa Safari | Non-Stop Waterhole Action",
+    "auto": true,
+    "added": "2026-12-07"
+  },
+  {
+    "id": "auto-giant-panda-cam-bszeov",
+    "title": "Giant Panda Cam",
+    "place": "Explore Panda and Polar Bear Cams",
+    "cat": "cuddly",
+    "tags": [
+      "panda",
+      "bears"
+    ],
+    "yt": "BsZEOvS3qTM",
+    "channelId": "UCQI1rdPytw4jDAjwqXVSgfA",
+    "tone": "#e8dcc6",
+    "blurb": "Panda bears spend a lot of their days eating bamboo, but the ones here at the Shenshuping Gengda Panda Center do take time out to play and climb the wood structures in their yards.",
+    "ytTitle": "LIVE Giant Panda Cam - Gengda Valley | explore.org",
+    "auto": true,
+    "added": "2026-12-07"
+  },
+  {
+    "id": "auto-animals-and-wildlife-gaylord-mic-tpgy7u",
+    "title": "Animals and Wildlife (Gaylord, Michigan)",
+    "place": "EarthCam",
+    "cat": "safari",
+    "tags": [
+      "wildlife",
+      "animals"
+    ],
+    "yt": "TPGY7UYzbKw",
+    "channelId": "UC6qrG3W8SMK0jior2olka3g",
+    "tone": "#d6e4cc",
+    "blurb": "EarthCam presents a live view of the popular Snowman Cam!",
+    "ytTitle": "EarthCam Live: Snowman Cam - Animals and Wildlife (Gaylord, Michigan)",
+    "auto": true,
+    "added": "2026-12-07"
+  },
+  {
+    "id": "auto-international-wolf-center-north--5e4lse",
+    "title": "International Wolf Center North Camera",
+    "place": "Explore Live Nature Cams",
+    "cat": "safari",
+    "tags": [
+      "africa",
+      "wolf",
+      "wolves",
+      "animals"
+    ],
+    "yt": "5e4lsEe4Vew",
+    "channelId": "UC-2KSeUU5SMCX6XLRD-AEvw",
+    "tone": "#bcd3e6",
+    "blurb": "Best Viewing Hours: 6-9 a.m.",
+    "ytTitle": "International Wolf Center North Camera powered by EXPLORE.org",
+    "auto": true,
+    "added": "2026-12-07"
   }
 ];
